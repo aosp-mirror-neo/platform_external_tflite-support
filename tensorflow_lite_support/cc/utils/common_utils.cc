@@ -60,7 +60,6 @@ std::vector<std::string> ReadIStreamByLine(std::istream* istream) {
 }  // namespace
 
 std::vector<std::string> LoadVocabFromFile(const std::string& path_to_vocab) {
-  std::vector<std::string> vocab_from_file;
   std::ifstream in(path_to_vocab.c_str());
   return ReadIStreamByLine(&in);
 }
